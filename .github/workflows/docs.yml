@@ -28,7 +28,7 @@ jobs:
 
       - name: Create PR for vimdoc changes
         id: vimdoc-pr
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
         with:
           commit-message: "docs: auto-generate vimdoc"
           title: "docs: auto-generate vimdoc"
@@ -59,7 +59,7 @@ jobs:
 
       - name: Create PR for API docs changes
         id: api-docs-pr
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
         with:
           commit-message: "docs: auto-generate API reference"
           title: "docs: auto-generate API reference"
